@@ -1,0 +1,11 @@
+# Install order matters on Windows (see README steps):
+#   pip install -r requirements.txt
+#   pip install face_recognition --no-deps
+# Optional (better detector): pip install tensorflow mtcnn
+streamlit
+opencv-python
+numpy
+Pillow
+Click
+dlib-bin
+face_recognition_models
